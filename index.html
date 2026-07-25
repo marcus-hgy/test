@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcus Ho — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <span class="nav-mark">MH</span>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Mechanical Engineering · Data &amp; Machine Learning</p>
+    <h1>Marcus Ho</h1>
+    <p class="hero-sub">I build systems that measure what can't be measured directly — soft sensors, physics-informed models, and the pipelines that feed them.</p>
+    <div class="hero-links">
+      <a class="btn btn-primary" href="#work">See the work</a>
+      <a class="btn btn-ghost" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/marcus-hgy" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+  <div class="hero-graphic" aria-hidden="true">
+    <svg viewBox="0 0 400 400" class="turbine-svg">
+      <circle cx="200" cy="200" r="140" class="ring ring-outer"/>
+      <circle cx="200" cy="200" r="90" class="ring ring-mid"/>
+      <circle cx="200" cy="200" r="40" class="ring ring-inner"/>
+      <g class="blades">
+        <line x1="200" y1="60" x2="200" y2="130" class="blade"/>
+        <line x1="340" y1="200" x2="270" y2="200" class="blade"/>
+        <line x1="200" y1="340" x2="200" y2="270" class="blade"/>
+        <line x1="60" y1="200" x2="130" y2="200" class="blade"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main>
+
+  <section id="work" class="section">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2>Selected Work</h2>
+    </div>
+
+    <article class="project">
+      <div class="project-text">
+        <p class="project-tag">Research · PyTorch · Physics-Informed ML</p>
+        <h3>Soft Sensor for Turbojet Engine Monitoring</h3>
+        <p>Developed a Physics-Informed Neural Network to estimate internal turbine temperature and pressure states on an SR-30 turbojet engine, using only upstream sensor readings — parameters otherwise impossible to measure directly due to extreme thermal exposure. Compared against physics-only and pure data-driven baselines across 14 experimental runs.</p>
+        <ul class="project-facts">
+          <li>R² of 0.994 for pressure prediction (data-driven model)</li>
+          <li>PINN correction improved T4 prediction from R² −0.40 → 0.87</li>
+          <li>Validated under 20% sensor noise and simulated sensor failure</li>
+        </ul>
+        <div class="project-links">
+          <a href="#" class="link-arrow">View code →</a>
+        </div>
+      </div>
+      <div class="project-visual" aria-hidden="true">
+        <div class="placeholder-viz">
+          <span>PROJECT VISUAL</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project project-reverse">
+      <div class="project-text">
+        <p class="project-tag">Internship · SQL · Data QA</p>
+        <h3>Fab Data Quality &amp; Emissions Reporting — SSMC</h3>
+        <p>Conducted data quality assurance across large-scale semiconductor fab datasets, investigated mass flow controller discrepancies, and built an automated greenhouse gas consumption pipeline delivering monthly emissions reports through an in-house BI dashboard.</p>
+        <ul class="project-facts">
+          <li>Cross-source reconciliation across multiple fab data systems</li>
+          <li>Root-cause analysis on instrumentation flow discrepancies</li>
+          <li>Automated pipeline replacing manual monthly reporting</li>
+        </ul>
+      </div>
+      <div class="project-visual" aria-hidden="true">
+        <div class="placeholder-viz">
+          <span>PROJECT VISUAL</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-text">
+        <p class="project-tag">Placeholder · Add your next project</p>
+        <h3>SQL + BI Dashboard Project</h3>
+        <p>Swap this card for your next build — a public-dataset SQL and dashboard project pairs well with your Business Intelligence coursework.</p>
+        <div class="project-links">
+          <a href="#" class="link-arrow">View code →</a>
+        </div>
+      </div>
+      <div class="project-visual" aria-hidden="true">
+        <div class="placeholder-viz placeholder-empty">
+          <span>+ ADD PROJECT</span>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="about" class="section section-about">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text">
+        Third-year Mechanical Engineering student at NTU, minoring in Computing &amp; Data Analytics. I work at the intersection of physical systems and data — using machine learning to solve problems that traditional instrumentation can't reach on its own. Currently building out SQL and BI fundamentals to complement a research background in physics-informed modeling.
+      </p>
+      <ul class="skills-list">
+        <li>Python</li>
+        <li>PyTorch</li>
+        <li>SQL</li>
+        <li>BigQuery</li>
+        <li>Physics-Informed ML</li>
+        <li>Statistical Modeling</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-contact">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2>Get in touch</h2>
+    </div>
+    <p class="contact-text">Open to data analyst, data engineering, and ML-adjacent roles.</p>
+    <a class="btn btn-primary" href="mailto:youremail@example.com">Email me →</a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>Marcus Ho © 2026</span>
+  <span>Built with HTML, CSS &amp; a little help.</span>
+</footer>
+
+</body>
+</html>
